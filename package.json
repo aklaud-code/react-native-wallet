@@ -69,7 +69,7 @@
     "@react-native-community/cli-platform-ios": "20.0.0",
     "@react-native/eslint-config": "0.81.0",
     "@react-native/gradle-plugin": "0.81.0",
-    "@release-it/conventional-changelog": "^5.0.0",
+    "@release-it/conventional-changelog": "^10.0.1",
     "@types/jest": "^29.5.14",
     "@types/react": "^19.1.0",
     "@typescript-eslint/eslint-plugin": "^6.15.0",
@@ -93,7 +93,7 @@
     "react": "19.1.0",
     "react-native": "0.81.0",
     "react-native-builder-bob": "^0.20.0",
-    "release-it": "^15.0.0",
+    "release-it": "^19.0.5",
     "turbo": "^1.10.7",
     "typescript": "^5.8.3"
   },
